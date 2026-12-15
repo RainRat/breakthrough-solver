@@ -1,0 +1,21 @@
+# Compiled binaries & build artifacts
+build_*
+*.o
+*.out
+
+# Generated proof certificates & temporary exports (multi-GB)
+*.btpf
+*.proof
+*.proof.gz
+*.tmp
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Scratch / IDE / OS files
+.scratch*
+.DS_Store
+*.swp
+.vscode/
+.idea/
